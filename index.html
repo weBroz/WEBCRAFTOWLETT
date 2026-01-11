@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Owlett | Interactive Learning</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="custom-cursor"></div>
+<div class="cursor-dot"></div>
+
+<nav class="invisible-nav">
+<div class="logo"><img id="nav-logo" src="owlett1.png" alt="Owlett Logo"></div>
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#features">Programs</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Kochi Hub</a></li>
+</ul>
+<div class="burger">
+<div class="line1"></div><div class="line2"></div><div class="line3"></div>
+</div>
+</nav>
+
+<header id="home" class="parallax-header">
+<div id="particles"></div>
+<div class="hero-content">
+<h1>Owlett Learning</h1>
+<p>The Future of Interactive Education in Kochi</p>
+<button class="cute-btn glow-effect show-success">Get Started</button>
+</div>
+</header>
+
+<section class="info-section">
+<div class="container">
+<h2>Redefining Education in Kerala</h2>
+<p>We combine technology with traditional learning methods right here in Edappally.</p>
+</div>
+</section>
+
+<section id="features" class="cards-section">
+<div class="card" data-title="Science Lab" data-img="p1.png" data-desc="Experience physics and chemistry like never before with our VR labs located in Kochi. Hands-on experiments for all students.">
+<div class="card-img-box"><img src="p1.png" alt="Science"></div>
+<div class="card-content">
+<h3>Science</h3>
+<p>Interactive labs and visuals.</p>
+<button class="cute-btn small-btn open-modal">View Details</button>
+</div>
+</div>
+<div class="card" data-title="English" data-img="p5.png" data-desc="Experience English like never before with our personalised trainers located in Kochi. Interactive classes for all students.">
+<div class="card-img-box"><img src="p5.png" alt="Science"></div>
+<div class="card-content">
+<h3>English</h3>
+<p>Interactive labs and visuals.</p>
+<button class="cute-btn small-btn open-modal">View Details</button>
+</div>
+</div>
+<div class="card" data-title="Computer Lab" data-img="p4.png" data-desc="Experience computer science like never before with our high tech labs located in Kochi. Hands-on experiments for all students.">
+<div class="card-img-box"><img src="p4.png" alt="Science"></div>
+<div class="card-content">
+<h3>Computer</h3>
+<p>Interactive labs and visuals.</p>
+<button class="cute-btn small-btn open-modal">View Details</button>
+</div>
+</div>
+<div class="card" data-title="Mathematics" data-img="p2.png" data-desc="Complex calculus and geometry made simple through our proprietary 3D visualization tools developed by MintLabs.">
+<div class="card-img-box"><img src="p2.png" alt="Math"></div>
+<div class="card-content">
+<h3>Mathematics</h3>
+<p>Visualizing complex problems.</p>
+<button class="cute-btn small-btn open-modal">View Details</button>
+</div>
+</div>
+<div class="card" data-title="History" data-img="p3.png" data-desc="Walk through the streets of ancient civilizations. Our history modules are more like time travel than reading textbooks.">
+<div class="card-img-box"><img src="p3.png" alt="History"></div>
+<div class="card-content">
+<h3>History</h3>
+<p>Time travel through VR.</p>
+<button class="cute-btn small-btn open-modal">View Details</button>
+</div>
+</div>
+<div class="card" data-title="geometry" data-img="p2.png" data-desc="Geometry made simple through our proprietary 3D visualization tools developed by MintLabs.">
+<div class="card-img-box"><img src="p2.png" alt="Geometry"></div>
+<div class="card-content">
+<h3>Geometry</h3>
+<p>Visualizing complex problems.</p>
+<button class="cute-btn small-btn open-modal">View Details</button>
+</div>
+</div>
+</section>
+
+
+
+<div id="infoModal" class="modal">
+<div class="modal-content">
+<span class="close-btn">&times;</span>
+<div class="modal-body">
+<div class="modal-img"><img id="modalImage" src="" alt=""></div>
+<div class="modal-text">
+<h2 id="modalTitle">Title</h2>
+<p id="modalDesc">Description goes here.</p>
+<button class="cute-btn show-success">Enroll Now</button>
+</div>
+</div>
+</div>
+</div>
+
+<div id="successModal" class="modal">
+<div class="modal-content success-content">
+<div class="success-body">
+<div class="checkmark-circle">
+<div class="checkmark"></div>
+</div>
+<h2>Success!</h2>
+<p>Your request has been submitted. We will contact you shortly.</p>
+<button class="cute-btn close-success">Awesome</button>
+</div>
+</div>
+</div>
+
+<section id="gallery" class="slider-section">
+<div class="slider-wrapper">
+<button class="prev-btn">&#10094;</button>
+<div class="slider-container">
+<div class="slide active">
+<img src="ws1.png" alt="Session">
+<h2>Interactive Sessions</h2>
+<p>Hands-on learning experience.</p>
+</div>
+<div class="slide">
+<img src="ws2.png" alt="Mentors">
+<h2>Expert Mentors</h2>
+<p>Top faculties from Kochi.</p>
+</div>
+<div class="slide">
+<img src="ws3.png" alt="Global">
+<h2>Global Curriculum</h2>
+<p>Standards that meet the world.</p>
+</div>
+</div>
+<button class="next-btn">&#10095;</button>
+</div>
+</section>
+
+<footer id="contact">
+<div class="footer-content">
+<h2>VISIT US</h2>
+<p>@ Owlett Learning Hub<br>Near Lulu Mall,Edappally<br>Kochi, Kerala 682024</p>
+<form class="contact-form">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email Address">
+<button type="submit" class="cute-btn show-success">Join Now</button>
+</form>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
